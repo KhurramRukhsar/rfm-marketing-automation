@@ -28,7 +28,7 @@ def load_product_data(path: str):
     df['product_id'] = df['product_id'].astype(str).str.strip().str.replace('.0$', '', regex=True)
     df['customer_id'] = df['customer_id'].astype(str).str.strip().str.replace('.0$', '', regex=True)
     if 'price' not in df.columns:
-        raise ValueError("Missing 'price' column in your_cleaned_product_data.csv")
+        raise ValueError("Missing 'price' column in sample_product_data.csv")
 
     products_df = df[['product_id', 'pure_names', 'true_vendor', 'price', 'cleaned_body', 'tags']].drop_duplicates(subset='product_id').reset_index(drop=True)
 

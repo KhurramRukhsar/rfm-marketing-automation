@@ -24,10 +24,10 @@ except Exception as e:
     st.stop()
 
 try:
-    load_product_data("your_cleaned_product_data.csv")
+    load_product_data("sample_product_data.csv")
 except FileNotFoundError:
-    logger.error("your_cleaned_product_data.csv not found")
-    st.error("❌ 'your_cleaned_product_data.csv' not found in the working directory.")
+    logger.error("sample_product_data.csv not found")
+    st.error("❌ 'sample_product_data.csv' not found in the working directory.")
     st.stop()
 except Exception as e:
     logger.error("Error loading product data: %s", e)

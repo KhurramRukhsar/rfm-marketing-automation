@@ -71,3 +71,7 @@ Please refer to the [Setup Guide](TECHNICAL_WALKTHROUGH.md#installation--setup) 
 ## 📄 License & Contact
 
 Portfolio project shared for demonstration. Sample data in this repository is synthetic.
+
+## Sample data
+
+`sample_product_data.csv` is **synthetic** demo data (fictional customers, products and a "Demo Store" vendor) with the same columns as the original input. No real customer or company data is included in this repository.

@@ -1,0 +1,241 @@
+customer_id,product_id,pure_names,price,quantity,cleaned_body,tags,true_vendor,product_type,status,created_at,updated_at,published_at
+100071,1011,Slow-Release Granules 1kg,1250.00,1,Feeds plants for up to 3 months,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-02-01 10:00:00+05,2025-02-01 10:00:00+05,2025-02-01 10:00:00+05
+100027,1004,Garden Hand Trowel,700.00,3,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-03-24 10:00:00+05,2025-03-24 10:00:00+05,2025-03-24 10:00:00+05
+100009,1002,Pruning Shears,1650.00,1,Stainless steel bypass pruner with safety lock,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-10-14 10:00:00+05,2025-10-14 10:00:00+05,2025-10-14 10:00:00+05
+100130,1002,Pruning Shears,1650.00,3,Stainless steel bypass pruner with safety lock,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-04-08 10:00:00+05,2025-04-08 10:00:00+05,2025-04-08 10:00:00+05
+100167,1001,Ceramic Plant Pot - Medium,1400.00,3,Glazed ceramic pot with drainage hole,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-09-07 10:00:00+05,2025-09-07 10:00:00+05,2025-09-07 10:00:00+05
+100151,1007,Chilli Seeds Pack,300.00,1,"Hot green chilli seeds, 40 seeds","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-04-15 10:00:00+05,2025-04-15 10:00:00+05,2025-04-15 10:00:00+05
+100041,1013,Soil Moisture Meter,1500.00,2,"Analogue meter, no batteries needed","{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-01-25 10:00:00+05,2025-01-25 10:00:00+05,2025-01-25 10:00:00+05
+100056,1006,Spinach Seeds Pack,250.00,1,Fast-growing leafy spinach seeds,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-05-05 10:00:00+05,2025-05-05 10:00:00+05,2025-05-05 10:00:00+05
+100025,1002,Pruning Shears,1650.00,1,Stainless steel bypass pruner with safety lock,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-02-13 10:00:00+05,2025-02-13 10:00:00+05,2025-02-13 10:00:00+05
+100068,1014,Garden Kneeler Pad,650.00,1,Foam pad for comfortable weeding,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-06-20 10:00:00+05,2025-06-20 10:00:00+05,2025-06-20 10:00:00+05
+100032,1012,Garden Sprayer 2L,1800.00,2,Pressure sprayer with adjustable nozzle,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-08-18 10:00:00+05,2025-08-18 10:00:00+05,2025-08-18 10:00:00+05
+100161,1002,Pruning Shears,1650.00,3,Stainless steel bypass pruner with safety lock,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-09-10 10:00:00+05,2025-09-10 10:00:00+05,2025-09-10 10:00:00+05
+100050,1014,Garden Kneeler Pad,650.00,1,Foam pad for comfortable weeding,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-06-19 10:00:00+05,2025-06-19 10:00:00+05,2025-06-19 10:00:00+05
+100075,1001,Ceramic Plant Pot - Medium,1400.00,1,Glazed ceramic pot with drainage hole,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-11-08 10:00:00+05,2025-11-08 10:00:00+05,2025-11-08 10:00:00+05
+100026,1014,Garden Kneeler Pad,650.00,2,Foam pad for comfortable weeding,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-04-28 10:00:00+05,2025-04-28 10:00:00+05,2025-04-28 10:00:00+05
+100094,1005,Tomato Seeds Pack,350.00,1,"Hybrid tomato seeds, 50 seeds per pack","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-08-21 10:00:00+05,2025-08-21 10:00:00+05,2025-08-21 10:00:00+05
+100172,1006,Spinach Seeds Pack,250.00,1,Fast-growing leafy spinach seeds,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-06-07 10:00:00+05,2025-06-07 10:00:00+05,2025-06-07 10:00:00+05
+100019,1012,Garden Sprayer 2L,1800.00,3,Pressure sprayer with adjustable nozzle,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-11-21 10:00:00+05,2025-11-21 10:00:00+05,2025-11-21 10:00:00+05
+100063,1011,Slow-Release Granules 1kg,1250.00,1,Feeds plants for up to 3 months,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-03-18 10:00:00+05,2025-03-18 10:00:00+05,2025-03-18 10:00:00+05
+100164,1008,Sunflower Seeds Pack,280.00,3,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-07-09 10:00:00+05,2025-07-09 10:00:00+05,2025-07-09 10:00:00+05
+100015,1004,Garden Hand Trowel,700.00,1,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-11-11 10:00:00+05,2025-11-11 10:00:00+05,2025-11-11 10:00:00+05
+100081,1014,Garden Kneeler Pad,650.00,2,Foam pad for comfortable weeding,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-01-26 10:00:00+05,2025-01-26 10:00:00+05,2025-01-26 10:00:00+05
+100146,1005,Tomato Seeds Pack,350.00,1,"Hybrid tomato seeds, 50 seeds per pack","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-02-07 10:00:00+05,2025-02-07 10:00:00+05,2025-02-07 10:00:00+05
+100102,1004,Garden Hand Trowel,700.00,2,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-11-16 10:00:00+05,2025-11-16 10:00:00+05,2025-11-16 10:00:00+05
+100064,1003,Watering Can 5L,950.00,3,Lightweight plastic can with long spout,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-05-05 10:00:00+05,2025-05-05 10:00:00+05,2025-05-05 10:00:00+05
+100150,1009,Organic Compost 5kg,900.00,2,Ready-to-use compost for pots and beds,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-05-24 10:00:00+05,2025-05-24 10:00:00+05,2025-05-24 10:00:00+05
+100057,1010,Liquid Plant Food 1L,1100.00,1,Balanced NPK liquid feed,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-07-12 10:00:00+05,2025-07-12 10:00:00+05,2025-07-12 10:00:00+05
+100013,1009,Organic Compost 5kg,900.00,1,Ready-to-use compost for pots and beds,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-08-03 10:00:00+05,2025-08-03 10:00:00+05,2025-08-03 10:00:00+05
+100175,1003,Watering Can 5L,950.00,2,Lightweight plastic can with long spout,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-11-06 10:00:00+05,2025-11-06 10:00:00+05,2025-11-06 10:00:00+05
+100098,1010,Liquid Plant Food 1L,1100.00,3,Balanced NPK liquid feed,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-02-13 10:00:00+05,2025-02-13 10:00:00+05,2025-02-13 10:00:00+05
+100142,1008,Sunflower Seeds Pack,280.00,1,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-09-09 10:00:00+05,2025-09-09 10:00:00+05,2025-09-09 10:00:00+05
+100175,1011,Slow-Release Granules 1kg,1250.00,3,Feeds plants for up to 3 months,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-12-04 10:00:00+05,2025-12-04 10:00:00+05,2025-12-04 10:00:00+05
+100165,1013,Soil Moisture Meter,1500.00,1,"Analogue meter, no batteries needed","{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-05-25 10:00:00+05,2025-05-25 10:00:00+05,2025-05-25 10:00:00+05
+100041,1002,Pruning Shears,1650.00,2,Stainless steel bypass pruner with safety lock,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-05-14 10:00:00+05,2025-05-14 10:00:00+05,2025-05-14 10:00:00+05
+100068,1001,Ceramic Plant Pot - Medium,1400.00,3,Glazed ceramic pot with drainage hole,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-12-24 10:00:00+05,2025-12-24 10:00:00+05,2025-12-24 10:00:00+05
+100028,1013,Soil Moisture Meter,1500.00,1,"Analogue meter, no batteries needed","{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-03-17 10:00:00+05,2025-03-17 10:00:00+05,2025-03-17 10:00:00+05
+100156,1014,Garden Kneeler Pad,650.00,1,Foam pad for comfortable weeding,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-11-17 10:00:00+05,2025-11-17 10:00:00+05,2025-11-17 10:00:00+05
+100042,1003,Watering Can 5L,950.00,3,Lightweight plastic can with long spout,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-06-25 10:00:00+05,2025-06-25 10:00:00+05,2025-06-25 10:00:00+05
+100154,1013,Soil Moisture Meter,1500.00,1,"Analogue meter, no batteries needed","{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-09-01 10:00:00+05,2025-09-01 10:00:00+05,2025-09-01 10:00:00+05
+100093,1008,Sunflower Seeds Pack,280.00,1,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-01-04 10:00:00+05,2025-01-04 10:00:00+05,2025-01-04 10:00:00+05
+100146,1004,Garden Hand Trowel,700.00,1,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-01-08 10:00:00+05,2025-01-08 10:00:00+05,2025-01-08 10:00:00+05
+100018,1002,Pruning Shears,1650.00,3,Stainless steel bypass pruner with safety lock,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-12-16 10:00:00+05,2025-12-16 10:00:00+05,2025-12-16 10:00:00+05
+100169,1013,Soil Moisture Meter,1500.00,2,"Analogue meter, no batteries needed","{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-03-05 10:00:00+05,2025-03-05 10:00:00+05,2025-03-05 10:00:00+05
+100136,1009,Organic Compost 5kg,900.00,3,Ready-to-use compost for pots and beds,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-03-09 10:00:00+05,2025-03-09 10:00:00+05,2025-03-09 10:00:00+05
+100177,1007,Chilli Seeds Pack,300.00,1,"Hot green chilli seeds, 40 seeds","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-04-18 10:00:00+05,2025-04-18 10:00:00+05,2025-04-18 10:00:00+05
+100172,1012,Garden Sprayer 2L,1800.00,1,Pressure sprayer with adjustable nozzle,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-05-13 10:00:00+05,2025-05-13 10:00:00+05,2025-05-13 10:00:00+05
+100031,1008,Sunflower Seeds Pack,280.00,1,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-09-15 10:00:00+05,2025-09-15 10:00:00+05,2025-09-15 10:00:00+05
+100006,1004,Garden Hand Trowel,700.00,3,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-02-11 10:00:00+05,2025-02-11 10:00:00+05,2025-02-11 10:00:00+05
+100057,1009,Organic Compost 5kg,900.00,1,Ready-to-use compost for pots and beds,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-04-19 10:00:00+05,2025-04-19 10:00:00+05,2025-04-19 10:00:00+05
+100016,1002,Pruning Shears,1650.00,1,Stainless steel bypass pruner with safety lock,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-12-21 10:00:00+05,2025-12-21 10:00:00+05,2025-12-21 10:00:00+05
+100085,1002,Pruning Shears,1650.00,1,Stainless steel bypass pruner with safety lock,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-01-28 10:00:00+05,2025-01-28 10:00:00+05,2025-01-28 10:00:00+05
+100172,1009,Organic Compost 5kg,900.00,2,Ready-to-use compost for pots and beds,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-04-09 10:00:00+05,2025-04-09 10:00:00+05,2025-04-09 10:00:00+05
+100147,1004,Garden Hand Trowel,700.00,3,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-09-05 10:00:00+05,2025-09-05 10:00:00+05,2025-09-05 10:00:00+05
+100122,1008,Sunflower Seeds Pack,280.00,2,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-04-26 10:00:00+05,2025-04-26 10:00:00+05,2025-04-26 10:00:00+05
+100169,1004,Garden Hand Trowel,700.00,2,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-02-04 10:00:00+05,2025-02-04 10:00:00+05,2025-02-04 10:00:00+05
+100120,1006,Spinach Seeds Pack,250.00,1,Fast-growing leafy spinach seeds,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-07-14 10:00:00+05,2025-07-14 10:00:00+05,2025-07-14 10:00:00+05
+100026,1011,Slow-Release Granules 1kg,1250.00,1,Feeds plants for up to 3 months,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-11-21 10:00:00+05,2025-11-21 10:00:00+05,2025-11-21 10:00:00+05
+100028,1007,Chilli Seeds Pack,300.00,1,"Hot green chilli seeds, 40 seeds","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-12-11 10:00:00+05,2025-12-11 10:00:00+05,2025-12-11 10:00:00+05
+100115,1004,Garden Hand Trowel,700.00,1,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-04-18 10:00:00+05,2025-04-18 10:00:00+05,2025-04-18 10:00:00+05
+100119,1007,Chilli Seeds Pack,300.00,1,"Hot green chilli seeds, 40 seeds","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-03-09 10:00:00+05,2025-03-09 10:00:00+05,2025-03-09 10:00:00+05
+100141,1014,Garden Kneeler Pad,650.00,1,Foam pad for comfortable weeding,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-02-15 10:00:00+05,2025-02-15 10:00:00+05,2025-02-15 10:00:00+05
+100004,1001,Ceramic Plant Pot - Medium,1400.00,1,Glazed ceramic pot with drainage hole,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-11-18 10:00:00+05,2025-11-18 10:00:00+05,2025-11-18 10:00:00+05
+100105,1013,Soil Moisture Meter,1500.00,2,"Analogue meter, no batteries needed","{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-04-06 10:00:00+05,2025-04-06 10:00:00+05,2025-04-06 10:00:00+05
+100103,1008,Sunflower Seeds Pack,280.00,1,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-04-28 10:00:00+05,2025-04-28 10:00:00+05,2025-04-28 10:00:00+05
+100100,1003,Watering Can 5L,950.00,1,Lightweight plastic can with long spout,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-07-01 10:00:00+05,2025-07-01 10:00:00+05,2025-07-01 10:00:00+05
+100109,1013,Soil Moisture Meter,1500.00,3,"Analogue meter, no batteries needed","{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-08-10 10:00:00+05,2025-08-10 10:00:00+05,2025-08-10 10:00:00+05
+100040,1011,Slow-Release Granules 1kg,1250.00,1,Feeds plants for up to 3 months,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-12-16 10:00:00+05,2025-12-16 10:00:00+05,2025-12-16 10:00:00+05
+100149,1005,Tomato Seeds Pack,350.00,3,"Hybrid tomato seeds, 50 seeds per pack","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-04-02 10:00:00+05,2025-04-02 10:00:00+05,2025-04-02 10:00:00+05
+100015,1001,Ceramic Plant Pot - Medium,1400.00,1,Glazed ceramic pot with drainage hole,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-12-11 10:00:00+05,2025-12-11 10:00:00+05,2025-12-11 10:00:00+05
+100136,1010,Liquid Plant Food 1L,1100.00,1,Balanced NPK liquid feed,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-08-17 10:00:00+05,2025-08-17 10:00:00+05,2025-08-17 10:00:00+05
+100048,1001,Ceramic Plant Pot - Medium,1400.00,1,Glazed ceramic pot with drainage hole,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-09-03 10:00:00+05,2025-09-03 10:00:00+05,2025-09-03 10:00:00+05
+100061,1010,Liquid Plant Food 1L,1100.00,2,Balanced NPK liquid feed,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-02-22 10:00:00+05,2025-02-22 10:00:00+05,2025-02-22 10:00:00+05
+100149,1002,Pruning Shears,1650.00,3,Stainless steel bypass pruner with safety lock,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-10-08 10:00:00+05,2025-10-08 10:00:00+05,2025-10-08 10:00:00+05
+100108,1001,Ceramic Plant Pot - Medium,1400.00,3,Glazed ceramic pot with drainage hole,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-10-03 10:00:00+05,2025-10-03 10:00:00+05,2025-10-03 10:00:00+05
+100067,1010,Liquid Plant Food 1L,1100.00,1,Balanced NPK liquid feed,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-09-11 10:00:00+05,2025-09-11 10:00:00+05,2025-09-11 10:00:00+05
+100062,1011,Slow-Release Granules 1kg,1250.00,1,Feeds plants for up to 3 months,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-12-11 10:00:00+05,2025-12-11 10:00:00+05,2025-12-11 10:00:00+05
+100166,1007,Chilli Seeds Pack,300.00,1,"Hot green chilli seeds, 40 seeds","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-03-22 10:00:00+05,2025-03-22 10:00:00+05,2025-03-22 10:00:00+05
+100019,1008,Sunflower Seeds Pack,280.00,1,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-06-25 10:00:00+05,2025-06-25 10:00:00+05,2025-06-25 10:00:00+05
+100026,1008,Sunflower Seeds Pack,280.00,1,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-10-19 10:00:00+05,2025-10-19 10:00:00+05,2025-10-19 10:00:00+05
+100068,1009,Organic Compost 5kg,900.00,1,Ready-to-use compost for pots and beds,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-04-17 10:00:00+05,2025-04-17 10:00:00+05,2025-04-17 10:00:00+05
+100095,1006,Spinach Seeds Pack,250.00,1,Fast-growing leafy spinach seeds,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-02-08 10:00:00+05,2025-02-08 10:00:00+05,2025-02-08 10:00:00+05
+100140,1003,Watering Can 5L,950.00,1,Lightweight plastic can with long spout,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-08-27 10:00:00+05,2025-08-27 10:00:00+05,2025-08-27 10:00:00+05
+100003,1010,Liquid Plant Food 1L,1100.00,3,Balanced NPK liquid feed,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-11-17 10:00:00+05,2025-11-17 10:00:00+05,2025-11-17 10:00:00+05
+100035,1005,Tomato Seeds Pack,350.00,1,"Hybrid tomato seeds, 50 seeds per pack","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-11-04 10:00:00+05,2025-11-04 10:00:00+05,2025-11-04 10:00:00+05
+100142,1002,Pruning Shears,1650.00,1,Stainless steel bypass pruner with safety lock,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-02-24 10:00:00+05,2025-02-24 10:00:00+05,2025-02-24 10:00:00+05
+100054,1005,Tomato Seeds Pack,350.00,1,"Hybrid tomato seeds, 50 seeds per pack","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-05-20 10:00:00+05,2025-05-20 10:00:00+05,2025-05-20 10:00:00+05
+100068,1004,Garden Hand Trowel,700.00,3,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-11-21 10:00:00+05,2025-11-21 10:00:00+05,2025-11-21 10:00:00+05
+100014,1008,Sunflower Seeds Pack,280.00,1,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-05-28 10:00:00+05,2025-05-28 10:00:00+05,2025-05-28 10:00:00+05
+100071,1011,Slow-Release Granules 1kg,1250.00,1,Feeds plants for up to 3 months,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-07-27 10:00:00+05,2025-07-27 10:00:00+05,2025-07-27 10:00:00+05
+100034,1001,Ceramic Plant Pot - Medium,1400.00,1,Glazed ceramic pot with drainage hole,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-06-25 10:00:00+05,2025-06-25 10:00:00+05,2025-06-25 10:00:00+05
+100142,1003,Watering Can 5L,950.00,2,Lightweight plastic can with long spout,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-12-15 10:00:00+05,2025-12-15 10:00:00+05,2025-12-15 10:00:00+05
+100020,1009,Organic Compost 5kg,900.00,1,Ready-to-use compost for pots and beds,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-01-04 10:00:00+05,2025-01-04 10:00:00+05,2025-01-04 10:00:00+05
+100095,1009,Organic Compost 5kg,900.00,3,Ready-to-use compost for pots and beds,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-01-27 10:00:00+05,2025-01-27 10:00:00+05,2025-01-27 10:00:00+05
+100033,1009,Organic Compost 5kg,900.00,1,Ready-to-use compost for pots and beds,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-03-14 10:00:00+05,2025-03-14 10:00:00+05,2025-03-14 10:00:00+05
+100011,1005,Tomato Seeds Pack,350.00,1,"Hybrid tomato seeds, 50 seeds per pack","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-06-26 10:00:00+05,2025-06-26 10:00:00+05,2025-06-26 10:00:00+05
+100171,1004,Garden Hand Trowel,700.00,1,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-11-08 10:00:00+05,2025-11-08 10:00:00+05,2025-11-08 10:00:00+05
+100105,1006,Spinach Seeds Pack,250.00,3,Fast-growing leafy spinach seeds,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-09-28 10:00:00+05,2025-09-28 10:00:00+05,2025-09-28 10:00:00+05
+100042,1012,Garden Sprayer 2L,1800.00,1,Pressure sprayer with adjustable nozzle,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-03-08 10:00:00+05,2025-03-08 10:00:00+05,2025-03-08 10:00:00+05
+100086,1007,Chilli Seeds Pack,300.00,2,"Hot green chilli seeds, 40 seeds","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-01-06 10:00:00+05,2025-01-06 10:00:00+05,2025-01-06 10:00:00+05
+100064,1013,Soil Moisture Meter,1500.00,1,"Analogue meter, no batteries needed","{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-11-28 10:00:00+05,2025-11-28 10:00:00+05,2025-11-28 10:00:00+05
+100098,1003,Watering Can 5L,950.00,1,Lightweight plastic can with long spout,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-12-04 10:00:00+05,2025-12-04 10:00:00+05,2025-12-04 10:00:00+05
+100052,1014,Garden Kneeler Pad,650.00,2,Foam pad for comfortable weeding,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-08-08 10:00:00+05,2025-08-08 10:00:00+05,2025-08-08 10:00:00+05
+100059,1006,Spinach Seeds Pack,250.00,1,Fast-growing leafy spinach seeds,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-05-27 10:00:00+05,2025-05-27 10:00:00+05,2025-05-27 10:00:00+05
+100103,1001,Ceramic Plant Pot - Medium,1400.00,1,Glazed ceramic pot with drainage hole,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-11-07 10:00:00+05,2025-11-07 10:00:00+05,2025-11-07 10:00:00+05
+100072,1005,Tomato Seeds Pack,350.00,1,"Hybrid tomato seeds, 50 seeds per pack","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-02-25 10:00:00+05,2025-02-25 10:00:00+05,2025-02-25 10:00:00+05
+100174,1011,Slow-Release Granules 1kg,1250.00,3,Feeds plants for up to 3 months,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-09-13 10:00:00+05,2025-09-13 10:00:00+05,2025-09-13 10:00:00+05
+100067,1006,Spinach Seeds Pack,250.00,1,Fast-growing leafy spinach seeds,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-01-04 10:00:00+05,2025-01-04 10:00:00+05,2025-01-04 10:00:00+05
+100028,1010,Liquid Plant Food 1L,1100.00,3,Balanced NPK liquid feed,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-05-02 10:00:00+05,2025-05-02 10:00:00+05,2025-05-02 10:00:00+05
+100081,1007,Chilli Seeds Pack,300.00,2,"Hot green chilli seeds, 40 seeds","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-06-24 10:00:00+05,2025-06-24 10:00:00+05,2025-06-24 10:00:00+05
+100099,1010,Liquid Plant Food 1L,1100.00,3,Balanced NPK liquid feed,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-09-04 10:00:00+05,2025-09-04 10:00:00+05,2025-09-04 10:00:00+05
+100112,1004,Garden Hand Trowel,700.00,1,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-05-02 10:00:00+05,2025-05-02 10:00:00+05,2025-05-02 10:00:00+05
+100172,1009,Organic Compost 5kg,900.00,1,Ready-to-use compost for pots and beds,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-09-22 10:00:00+05,2025-09-22 10:00:00+05,2025-09-22 10:00:00+05
+100171,1006,Spinach Seeds Pack,250.00,1,Fast-growing leafy spinach seeds,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-07-03 10:00:00+05,2025-07-03 10:00:00+05,2025-07-03 10:00:00+05
+100032,1010,Liquid Plant Food 1L,1100.00,1,Balanced NPK liquid feed,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-06-22 10:00:00+05,2025-06-22 10:00:00+05,2025-06-22 10:00:00+05
+100105,1009,Organic Compost 5kg,900.00,1,Ready-to-use compost for pots and beds,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-05-22 10:00:00+05,2025-05-22 10:00:00+05,2025-05-22 10:00:00+05
+100142,1007,Chilli Seeds Pack,300.00,1,"Hot green chilli seeds, 40 seeds","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-12-10 10:00:00+05,2025-12-10 10:00:00+05,2025-12-10 10:00:00+05
+100098,1004,Garden Hand Trowel,700.00,1,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-07-22 10:00:00+05,2025-07-22 10:00:00+05,2025-07-22 10:00:00+05
+100104,1010,Liquid Plant Food 1L,1100.00,3,Balanced NPK liquid feed,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-10-10 10:00:00+05,2025-10-10 10:00:00+05,2025-10-10 10:00:00+05
+100074,1014,Garden Kneeler Pad,650.00,1,Foam pad for comfortable weeding,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-01-10 10:00:00+05,2025-01-10 10:00:00+05,2025-01-10 10:00:00+05
+100168,1007,Chilli Seeds Pack,300.00,1,"Hot green chilli seeds, 40 seeds","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-10-20 10:00:00+05,2025-10-20 10:00:00+05,2025-10-20 10:00:00+05
+100173,1008,Sunflower Seeds Pack,280.00,1,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-08-15 10:00:00+05,2025-08-15 10:00:00+05,2025-08-15 10:00:00+05
+100044,1009,Organic Compost 5kg,900.00,1,Ready-to-use compost for pots and beds,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-08-26 10:00:00+05,2025-08-26 10:00:00+05,2025-08-26 10:00:00+05
+100163,1005,Tomato Seeds Pack,350.00,3,"Hybrid tomato seeds, 50 seeds per pack","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-09-22 10:00:00+05,2025-09-22 10:00:00+05,2025-09-22 10:00:00+05
+100061,1006,Spinach Seeds Pack,250.00,1,Fast-growing leafy spinach seeds,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-02-27 10:00:00+05,2025-02-27 10:00:00+05,2025-02-27 10:00:00+05
+100007,1004,Garden Hand Trowel,700.00,1,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-04-05 10:00:00+05,2025-04-05 10:00:00+05,2025-04-05 10:00:00+05
+100019,1004,Garden Hand Trowel,700.00,2,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-08-20 10:00:00+05,2025-08-20 10:00:00+05,2025-08-20 10:00:00+05
+100050,1007,Chilli Seeds Pack,300.00,2,"Hot green chilli seeds, 40 seeds","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-11-19 10:00:00+05,2025-11-19 10:00:00+05,2025-11-19 10:00:00+05
+100038,1008,Sunflower Seeds Pack,280.00,1,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-07-08 10:00:00+05,2025-07-08 10:00:00+05,2025-07-08 10:00:00+05
+100109,1013,Soil Moisture Meter,1500.00,1,"Analogue meter, no batteries needed","{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-02-25 10:00:00+05,2025-02-25 10:00:00+05,2025-02-25 10:00:00+05
+100119,1003,Watering Can 5L,950.00,1,Lightweight plastic can with long spout,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-12-17 10:00:00+05,2025-12-17 10:00:00+05,2025-12-17 10:00:00+05
+100032,1009,Organic Compost 5kg,900.00,2,Ready-to-use compost for pots and beds,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-04-28 10:00:00+05,2025-04-28 10:00:00+05,2025-04-28 10:00:00+05
+100136,1003,Watering Can 5L,950.00,3,Lightweight plastic can with long spout,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-08-22 10:00:00+05,2025-08-22 10:00:00+05,2025-08-22 10:00:00+05
+100114,1010,Liquid Plant Food 1L,1100.00,3,Balanced NPK liquid feed,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-06-25 10:00:00+05,2025-06-25 10:00:00+05,2025-06-25 10:00:00+05
+100110,1014,Garden Kneeler Pad,650.00,3,Foam pad for comfortable weeding,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-12-17 10:00:00+05,2025-12-17 10:00:00+05,2025-12-17 10:00:00+05
+100122,1008,Sunflower Seeds Pack,280.00,2,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-03-24 10:00:00+05,2025-03-24 10:00:00+05,2025-03-24 10:00:00+05
+100164,1005,Tomato Seeds Pack,350.00,1,"Hybrid tomato seeds, 50 seeds per pack","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-04-27 10:00:00+05,2025-04-27 10:00:00+05,2025-04-27 10:00:00+05
+100161,1013,Soil Moisture Meter,1500.00,1,"Analogue meter, no batteries needed","{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-09-16 10:00:00+05,2025-09-16 10:00:00+05,2025-09-16 10:00:00+05
+100074,1005,Tomato Seeds Pack,350.00,1,"Hybrid tomato seeds, 50 seeds per pack","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-08-03 10:00:00+05,2025-08-03 10:00:00+05,2025-08-03 10:00:00+05
+100139,1005,Tomato Seeds Pack,350.00,1,"Hybrid tomato seeds, 50 seeds per pack","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-06-11 10:00:00+05,2025-06-11 10:00:00+05,2025-06-11 10:00:00+05
+100099,1003,Watering Can 5L,950.00,1,Lightweight plastic can with long spout,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-03-08 10:00:00+05,2025-03-08 10:00:00+05,2025-03-08 10:00:00+05
+100107,1012,Garden Sprayer 2L,1800.00,2,Pressure sprayer with adjustable nozzle,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-04-03 10:00:00+05,2025-04-03 10:00:00+05,2025-04-03 10:00:00+05
+100107,1006,Spinach Seeds Pack,250.00,1,Fast-growing leafy spinach seeds,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-09-15 10:00:00+05,2025-09-15 10:00:00+05,2025-09-15 10:00:00+05
+100150,1004,Garden Hand Trowel,700.00,1,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-07-13 10:00:00+05,2025-07-13 10:00:00+05,2025-07-13 10:00:00+05
+100123,1014,Garden Kneeler Pad,650.00,1,Foam pad for comfortable weeding,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-10-13 10:00:00+05,2025-10-13 10:00:00+05,2025-10-13 10:00:00+05
+100100,1006,Spinach Seeds Pack,250.00,2,Fast-growing leafy spinach seeds,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-05-25 10:00:00+05,2025-05-25 10:00:00+05,2025-05-25 10:00:00+05
+100140,1009,Organic Compost 5kg,900.00,3,Ready-to-use compost for pots and beds,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-12-24 10:00:00+05,2025-12-24 10:00:00+05,2025-12-24 10:00:00+05
+100070,1004,Garden Hand Trowel,700.00,2,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-08-08 10:00:00+05,2025-08-08 10:00:00+05,2025-08-08 10:00:00+05
+100087,1008,Sunflower Seeds Pack,280.00,2,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-01-13 10:00:00+05,2025-01-13 10:00:00+05,2025-01-13 10:00:00+05
+100120,1012,Garden Sprayer 2L,1800.00,1,Pressure sprayer with adjustable nozzle,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-03-27 10:00:00+05,2025-03-27 10:00:00+05,2025-03-27 10:00:00+05
+100101,1010,Liquid Plant Food 1L,1100.00,3,Balanced NPK liquid feed,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-09-01 10:00:00+05,2025-09-01 10:00:00+05,2025-09-01 10:00:00+05
+100022,1010,Liquid Plant Food 1L,1100.00,2,Balanced NPK liquid feed,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-11-01 10:00:00+05,2025-11-01 10:00:00+05,2025-11-01 10:00:00+05
+100013,1003,Watering Can 5L,950.00,1,Lightweight plastic can with long spout,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-08-06 10:00:00+05,2025-08-06 10:00:00+05,2025-08-06 10:00:00+05
+100117,1007,Chilli Seeds Pack,300.00,1,"Hot green chilli seeds, 40 seeds","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-06-07 10:00:00+05,2025-06-07 10:00:00+05,2025-06-07 10:00:00+05
+100108,1006,Spinach Seeds Pack,250.00,1,Fast-growing leafy spinach seeds,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-07-09 10:00:00+05,2025-07-09 10:00:00+05,2025-07-09 10:00:00+05
+100005,1014,Garden Kneeler Pad,650.00,3,Foam pad for comfortable weeding,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-02-16 10:00:00+05,2025-02-16 10:00:00+05,2025-02-16 10:00:00+05
+100167,1001,Ceramic Plant Pot - Medium,1400.00,1,Glazed ceramic pot with drainage hole,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-06-08 10:00:00+05,2025-06-08 10:00:00+05,2025-06-08 10:00:00+05
+100008,1013,Soil Moisture Meter,1500.00,1,"Analogue meter, no batteries needed","{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-11-02 10:00:00+05,2025-11-02 10:00:00+05,2025-11-02 10:00:00+05
+100040,1004,Garden Hand Trowel,700.00,1,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-01-20 10:00:00+05,2025-01-20 10:00:00+05,2025-01-20 10:00:00+05
+100030,1003,Watering Can 5L,950.00,3,Lightweight plastic can with long spout,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-08-22 10:00:00+05,2025-08-22 10:00:00+05,2025-08-22 10:00:00+05
+100066,1004,Garden Hand Trowel,700.00,1,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-08-23 10:00:00+05,2025-08-23 10:00:00+05,2025-08-23 10:00:00+05
+100030,1003,Watering Can 5L,950.00,1,Lightweight plastic can with long spout,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-10-20 10:00:00+05,2025-10-20 10:00:00+05,2025-10-20 10:00:00+05
+100007,1005,Tomato Seeds Pack,350.00,1,"Hybrid tomato seeds, 50 seeds per pack","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-02-19 10:00:00+05,2025-02-19 10:00:00+05,2025-02-19 10:00:00+05
+100102,1010,Liquid Plant Food 1L,1100.00,1,Balanced NPK liquid feed,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-11-13 10:00:00+05,2025-11-13 10:00:00+05,2025-11-13 10:00:00+05
+100161,1002,Pruning Shears,1650.00,1,Stainless steel bypass pruner with safety lock,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-10-23 10:00:00+05,2025-10-23 10:00:00+05,2025-10-23 10:00:00+05
+100078,1002,Pruning Shears,1650.00,3,Stainless steel bypass pruner with safety lock,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-12-25 10:00:00+05,2025-12-25 10:00:00+05,2025-12-25 10:00:00+05
+100145,1013,Soil Moisture Meter,1500.00,1,"Analogue meter, no batteries needed","{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-02-26 10:00:00+05,2025-02-26 10:00:00+05,2025-02-26 10:00:00+05
+100170,1006,Spinach Seeds Pack,250.00,1,Fast-growing leafy spinach seeds,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-09-14 10:00:00+05,2025-09-14 10:00:00+05,2025-09-14 10:00:00+05
+100088,1002,Pruning Shears,1650.00,1,Stainless steel bypass pruner with safety lock,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-09-21 10:00:00+05,2025-09-21 10:00:00+05,2025-09-21 10:00:00+05
+100126,1014,Garden Kneeler Pad,650.00,1,Foam pad for comfortable weeding,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-07-27 10:00:00+05,2025-07-27 10:00:00+05,2025-07-27 10:00:00+05
+100118,1007,Chilli Seeds Pack,300.00,1,"Hot green chilli seeds, 40 seeds","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-06-21 10:00:00+05,2025-06-21 10:00:00+05,2025-06-21 10:00:00+05
+100134,1007,Chilli Seeds Pack,300.00,1,"Hot green chilli seeds, 40 seeds","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-03-24 10:00:00+05,2025-03-24 10:00:00+05,2025-03-24 10:00:00+05
+100124,1010,Liquid Plant Food 1L,1100.00,2,Balanced NPK liquid feed,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-09-25 10:00:00+05,2025-09-25 10:00:00+05,2025-09-25 10:00:00+05
+100069,1007,Chilli Seeds Pack,300.00,1,"Hot green chilli seeds, 40 seeds","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-12-19 10:00:00+05,2025-12-19 10:00:00+05,2025-12-19 10:00:00+05
+100023,1014,Garden Kneeler Pad,650.00,1,Foam pad for comfortable weeding,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-04-27 10:00:00+05,2025-04-27 10:00:00+05,2025-04-27 10:00:00+05
+100119,1008,Sunflower Seeds Pack,280.00,3,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-04-25 10:00:00+05,2025-04-25 10:00:00+05,2025-04-25 10:00:00+05
+100087,1010,Liquid Plant Food 1L,1100.00,1,Balanced NPK liquid feed,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-11-13 10:00:00+05,2025-11-13 10:00:00+05,2025-11-13 10:00:00+05
+100125,1008,Sunflower Seeds Pack,280.00,1,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-06-06 10:00:00+05,2025-06-06 10:00:00+05,2025-06-06 10:00:00+05
+100072,1006,Spinach Seeds Pack,250.00,3,Fast-growing leafy spinach seeds,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-05-11 10:00:00+05,2025-05-11 10:00:00+05,2025-05-11 10:00:00+05
+100003,1012,Garden Sprayer 2L,1800.00,3,Pressure sprayer with adjustable nozzle,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-05-18 10:00:00+05,2025-05-18 10:00:00+05,2025-05-18 10:00:00+05
+100105,1004,Garden Hand Trowel,700.00,2,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-02-08 10:00:00+05,2025-02-08 10:00:00+05,2025-02-08 10:00:00+05
+100122,1009,Organic Compost 5kg,900.00,2,Ready-to-use compost for pots and beds,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-04-23 10:00:00+05,2025-04-23 10:00:00+05,2025-04-23 10:00:00+05
+100076,1008,Sunflower Seeds Pack,280.00,1,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-01-03 10:00:00+05,2025-01-03 10:00:00+05,2025-01-03 10:00:00+05
+100079,1007,Chilli Seeds Pack,300.00,3,"Hot green chilli seeds, 40 seeds","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-12-08 10:00:00+05,2025-12-08 10:00:00+05,2025-12-08 10:00:00+05
+100136,1006,Spinach Seeds Pack,250.00,1,Fast-growing leafy spinach seeds,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-08-18 10:00:00+05,2025-08-18 10:00:00+05,2025-08-18 10:00:00+05
+100085,1007,Chilli Seeds Pack,300.00,1,"Hot green chilli seeds, 40 seeds","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-12-18 10:00:00+05,2025-12-18 10:00:00+05,2025-12-18 10:00:00+05
+100079,1012,Garden Sprayer 2L,1800.00,1,Pressure sprayer with adjustable nozzle,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-08-09 10:00:00+05,2025-08-09 10:00:00+05,2025-08-09 10:00:00+05
+100050,1004,Garden Hand Trowel,700.00,1,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-02-24 10:00:00+05,2025-02-24 10:00:00+05,2025-02-24 10:00:00+05
+100177,1002,Pruning Shears,1650.00,1,Stainless steel bypass pruner with safety lock,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-12-18 10:00:00+05,2025-12-18 10:00:00+05,2025-12-18 10:00:00+05
+100124,1004,Garden Hand Trowel,700.00,1,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-04-24 10:00:00+05,2025-04-24 10:00:00+05,2025-04-24 10:00:00+05
+100135,1012,Garden Sprayer 2L,1800.00,3,Pressure sprayer with adjustable nozzle,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-10-25 10:00:00+05,2025-10-25 10:00:00+05,2025-10-25 10:00:00+05
+100050,1005,Tomato Seeds Pack,350.00,1,"Hybrid tomato seeds, 50 seeds per pack","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-02-27 10:00:00+05,2025-02-27 10:00:00+05,2025-02-27 10:00:00+05
+100078,1004,Garden Hand Trowel,700.00,1,Rust-resistant trowel with soft grip,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-06-06 10:00:00+05,2025-06-06 10:00:00+05,2025-06-06 10:00:00+05
+100071,1012,Garden Sprayer 2L,1800.00,1,Pressure sprayer with adjustable nozzle,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-09-05 10:00:00+05,2025-09-05 10:00:00+05,2025-09-05 10:00:00+05
+100179,1001,Ceramic Plant Pot - Medium,1400.00,1,Glazed ceramic pot with drainage hole,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-09-10 10:00:00+05,2025-09-10 10:00:00+05,2025-09-10 10:00:00+05
+100004,1011,Slow-Release Granules 1kg,1250.00,3,Feeds plants for up to 3 months,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-08-04 10:00:00+05,2025-08-04 10:00:00+05,2025-08-04 10:00:00+05
+100113,1005,Tomato Seeds Pack,350.00,1,"Hybrid tomato seeds, 50 seeds per pack","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-08-16 10:00:00+05,2025-08-16 10:00:00+05,2025-08-16 10:00:00+05
+100123,1003,Watering Can 5L,950.00,1,Lightweight plastic can with long spout,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-01-09 10:00:00+05,2025-01-09 10:00:00+05,2025-01-09 10:00:00+05
+100126,1014,Garden Kneeler Pad,650.00,1,Foam pad for comfortable weeding,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-02-13 10:00:00+05,2025-02-13 10:00:00+05,2025-02-13 10:00:00+05
+100014,1010,Liquid Plant Food 1L,1100.00,1,Balanced NPK liquid feed,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-11-22 10:00:00+05,2025-11-22 10:00:00+05,2025-11-22 10:00:00+05
+100022,1003,Watering Can 5L,950.00,1,Lightweight plastic can with long spout,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-10-10 10:00:00+05,2025-10-10 10:00:00+05,2025-10-10 10:00:00+05
+100107,1002,Pruning Shears,1650.00,3,Stainless steel bypass pruner with safety lock,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-09-25 10:00:00+05,2025-09-25 10:00:00+05,2025-09-25 10:00:00+05
+100134,1010,Liquid Plant Food 1L,1100.00,2,Balanced NPK liquid feed,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-10-08 10:00:00+05,2025-10-08 10:00:00+05,2025-10-08 10:00:00+05
+100151,1008,Sunflower Seeds Pack,280.00,2,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-08-10 10:00:00+05,2025-08-10 10:00:00+05,2025-08-10 10:00:00+05
+100016,1005,Tomato Seeds Pack,350.00,3,"Hybrid tomato seeds, 50 seeds per pack","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-10-20 10:00:00+05,2025-10-20 10:00:00+05,2025-10-20 10:00:00+05
+100054,1012,Garden Sprayer 2L,1800.00,1,Pressure sprayer with adjustable nozzle,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-02-25 10:00:00+05,2025-02-25 10:00:00+05,2025-02-25 10:00:00+05
+100041,1005,Tomato Seeds Pack,350.00,1,"Hybrid tomato seeds, 50 seeds per pack","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-11-03 10:00:00+05,2025-11-03 10:00:00+05,2025-11-03 10:00:00+05
+100041,1003,Watering Can 5L,950.00,1,Lightweight plastic can with long spout,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-09-03 10:00:00+05,2025-09-03 10:00:00+05,2025-09-03 10:00:00+05
+100153,1007,Chilli Seeds Pack,300.00,2,"Hot green chilli seeds, 40 seeds","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-08-23 10:00:00+05,2025-08-23 10:00:00+05,2025-08-23 10:00:00+05
+100074,1005,Tomato Seeds Pack,350.00,1,"Hybrid tomato seeds, 50 seeds per pack","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-01-08 10:00:00+05,2025-01-08 10:00:00+05,2025-01-08 10:00:00+05
+100176,1012,Garden Sprayer 2L,1800.00,1,Pressure sprayer with adjustable nozzle,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-08-03 10:00:00+05,2025-08-03 10:00:00+05,2025-08-03 10:00:00+05
+100170,1005,Tomato Seeds Pack,350.00,1,"Hybrid tomato seeds, 50 seeds per pack","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-11-19 10:00:00+05,2025-11-19 10:00:00+05,2025-11-19 10:00:00+05
+100058,1007,Chilli Seeds Pack,300.00,1,"Hot green chilli seeds, 40 seeds","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-02-18 10:00:00+05,2025-02-18 10:00:00+05,2025-02-18 10:00:00+05
+100016,1005,Tomato Seeds Pack,350.00,1,"Hybrid tomato seeds, 50 seeds per pack","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-03-03 10:00:00+05,2025-03-03 10:00:00+05,2025-03-03 10:00:00+05
+100146,1013,Soil Moisture Meter,1500.00,1,"Analogue meter, no batteries needed","{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-05-20 10:00:00+05,2025-05-20 10:00:00+05,2025-05-20 10:00:00+05
+100177,1008,Sunflower Seeds Pack,280.00,1,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-02-15 10:00:00+05,2025-02-15 10:00:00+05,2025-02-15 10:00:00+05
+100129,1012,Garden Sprayer 2L,1800.00,3,Pressure sprayer with adjustable nozzle,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-07-09 10:00:00+05,2025-07-09 10:00:00+05,2025-07-09 10:00:00+05
+100154,1008,Sunflower Seeds Pack,280.00,1,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-08-03 10:00:00+05,2025-08-03 10:00:00+05,2025-08-03 10:00:00+05
+100155,1007,Chilli Seeds Pack,300.00,1,"Hot green chilli seeds, 40 seeds","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-12-11 10:00:00+05,2025-12-11 10:00:00+05,2025-12-11 10:00:00+05
+100173,1001,Ceramic Plant Pot - Medium,1400.00,3,Glazed ceramic pot with drainage hole,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-02-08 10:00:00+05,2025-02-08 10:00:00+05,2025-02-08 10:00:00+05
+100173,1010,Liquid Plant Food 1L,1100.00,1,Balanced NPK liquid feed,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-01-25 10:00:00+05,2025-01-25 10:00:00+05,2025-01-25 10:00:00+05
+100045,1010,Liquid Plant Food 1L,1100.00,2,Balanced NPK liquid feed,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-01-25 10:00:00+05,2025-01-25 10:00:00+05,2025-01-25 10:00:00+05
+100072,1009,Organic Compost 5kg,900.00,1,Ready-to-use compost for pots and beds,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-11-15 10:00:00+05,2025-11-15 10:00:00+05,2025-11-15 10:00:00+05
+100126,1010,Liquid Plant Food 1L,1100.00,1,Balanced NPK liquid feed,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-07-21 10:00:00+05,2025-07-21 10:00:00+05,2025-07-21 10:00:00+05
+100086,1008,Sunflower Seeds Pack,280.00,1,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-06-14 10:00:00+05,2025-06-14 10:00:00+05,2025-06-14 10:00:00+05
+100042,1011,Slow-Release Granules 1kg,1250.00,1,Feeds plants for up to 3 months,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-02-28 10:00:00+05,2025-02-28 10:00:00+05,2025-02-28 10:00:00+05
+100074,1007,Chilli Seeds Pack,300.00,2,"Hot green chilli seeds, 40 seeds","{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-12-16 10:00:00+05,2025-12-16 10:00:00+05,2025-12-16 10:00:00+05
+100117,1014,Garden Kneeler Pad,650.00,1,Foam pad for comfortable weeding,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-09-02 10:00:00+05,2025-09-02 10:00:00+05,2025-09-02 10:00:00+05
+100030,1006,Spinach Seeds Pack,250.00,2,Fast-growing leafy spinach seeds,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-05-11 10:00:00+05,2025-05-11 10:00:00+05,2025-05-11 10:00:00+05
+100001,1014,Garden Kneeler Pad,650.00,3,Foam pad for comfortable weeding,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-09-27 10:00:00+05,2025-09-27 10:00:00+05,2025-09-27 10:00:00+05
+100049,1008,Sunflower Seeds Pack,280.00,3,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-07-02 10:00:00+05,2025-07-02 10:00:00+05,2025-07-02 10:00:00+05
+100128,1006,Spinach Seeds Pack,250.00,2,Fast-growing leafy spinach seeds,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-10-25 10:00:00+05,2025-10-25 10:00:00+05,2025-10-25 10:00:00+05
+100069,1013,Soil Moisture Meter,1500.00,3,"Analogue meter, no batteries needed","{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-01-07 10:00:00+05,2025-01-07 10:00:00+05,2025-01-07 10:00:00+05
+100179,1003,Watering Can 5L,950.00,2,Lightweight plastic can with long spout,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-05-15 10:00:00+05,2025-05-15 10:00:00+05,2025-05-15 10:00:00+05
+100156,1002,Pruning Shears,1650.00,1,Stainless steel bypass pruner with safety lock,"{""Gardening"",""Demo""}",Demo Store,Gardening,ACTIVE,2025-01-21 10:00:00+05,2025-01-21 10:00:00+05,2025-01-21 10:00:00+05
+100142,1012,Garden Sprayer 2L,1800.00,1,Pressure sprayer with adjustable nozzle,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-03-10 10:00:00+05,2025-03-10 10:00:00+05,2025-03-10 10:00:00+05
+100058,1009,Organic Compost 5kg,900.00,1,Ready-to-use compost for pots and beds,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-07-03 10:00:00+05,2025-07-03 10:00:00+05,2025-07-03 10:00:00+05
+100040,1008,Sunflower Seeds Pack,280.00,2,Tall sunflower variety for borders,"{""Seeds"",""Demo""}",Demo Store,Seeds,ACTIVE,2025-02-21 10:00:00+05,2025-02-21 10:00:00+05,2025-02-21 10:00:00+05
+100070,1012,Garden Sprayer 2L,1800.00,2,Pressure sprayer with adjustable nozzle,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-05-17 10:00:00+05,2025-05-17 10:00:00+05,2025-05-17 10:00:00+05
+100063,1014,Garden Kneeler Pad,650.00,2,Foam pad for comfortable weeding,"{""Tools"",""Demo""}",Demo Store,Tools,ACTIVE,2025-08-16 10:00:00+05,2025-08-16 10:00:00+05,2025-08-16 10:00:00+05
+100049,1009,Organic Compost 5kg,900.00,3,Ready-to-use compost for pots and beds,"{""Fertilizer"",""Demo""}",Demo Store,Fertilizer,ACTIVE,2025-03-13 10:00:00+05,2025-03-13 10:00:00+05,2025-03-13 10:00:00+05
